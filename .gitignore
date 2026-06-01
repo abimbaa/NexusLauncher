@@ -1,0 +1,16 @@
+# Compiled Binaries
+*.exe
+*.exe~
+*.zip
+launcher.exe
+launcher.exe~
+NexusLauncher.zip
+
+# Local database and user settings
+data/
+temp.json
+
+# Go workspaces & dependencies
+go.work
+bin/
+pkg/
